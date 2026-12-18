@@ -1,0 +1,36 @@
+body {
+    background-color: #f5eee6;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #5c3825;
+    font-weight: bold;
+}
+
+h4 {
+    color: #6f4228;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.table th {
+    vertical-align: middle;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+button {
+    min-width: 90px;
+}
